@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Wordle Bot</h1>
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="daily">Daily</button>
+                    <button class="tab-btn" data-tab="random">Random</button>
+                    <button class="tab-btn" data-tab="custom">Custom</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div class="tab-pane active" id="daily-tab">
+                        <p>Play today's Wordle puzzle!</p>
+                    </div>
+                    
+                    <div class="tab-pane" id="random-tab">
+                        <div class="input-group">
+                            <input type="number" id="seed-input" placeholder="Enter seed (optional)" min="1">
+                            <small>Leave empty for random word, or enter a number > 0</small>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="custom-tab">
+                        <div class="input-group">
+                            <input type="text" id="custom-word" placeholder="Enter 5-letter word" maxlength="5">
+                            <button id="custom-submit">Set Word</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-board">
+            <!-- Grid will be populated by JavaScript -->
+        </div>
+
+        <div class="controls">
+            <button id="reset-btn">Reset</button>
+            <button id="start-bot">Start Bot</button>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+    <script src="word.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
